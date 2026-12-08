@@ -11,11 +11,13 @@
 \usepackage{xcolor}
 \usepackage{xunicode}
 
+\newcommand\subtitle{}
+
 % Redefine maketitle to print just the title
 \def\@maketitle{%
   \newpage
   \noindent\LARGE\textbf\@title\par
-  \noindent\@author\par
+  \noindent\subtitle\par
   \vskip 1.5em
   }
 
